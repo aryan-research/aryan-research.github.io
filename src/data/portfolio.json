@@ -1,0 +1,278 @@
+{
+  "profile": {
+    "name": "Aryan",
+    "portrait": "assets/images/portrait.jpg",
+    "degree": "B.Tech, Electronics & Communication Engineering (2023–2027)",
+    "institution": "USICT, GGSIPU, New Delhi · CGPA 9.02 / 10 · Top 5%",
+    "location": "Delhi NCR, India",
+    "status": "Incoming Research Intern @ NCBS-TIFR (Jan 2027) · Seeking Fall 2027 PhD / Post-Bac roles",
+    "bio": "Final-year ECE undergraduate moving into bioengineering, organ-on-chip systems and developmental neurobiology. I connect custom bio-instrumentation (high-voltage ultrasound PCBs, stage-top live-cell incubators, FPGA and VLSI hardware) with wet-lab molecular biology, human epileptogenic tissue handling and computational multi-omics. From 11 January 2027 I join Prof. Upinder Singh Bhalla's lab at NCBS-TIFR, Bengaluru, on the HIBITSU transcranial ultrasound project. I am exploring Fall 2027 PhD and post-baccalaureate positions.",
+    "email": "aryan.academic01@gmail.com",
+    "github": "https://github.com/AryanPROFFESOR",
+    "linkedin": "https://www.linkedin.com/in/aryan-09176b1b6/",
+    "orcid": "",
+    "cv": "assets/cv/Aryan_CV.pdf",
+    "updated": "December 2026"
+  },
+  "news": [
+    { "date": "Jan 2027", "text": "Joining Prof. Upinder Singh Bhalla's lab at NCBS-TIFR as a research intern on the HIBITSU brain ultrasound imaging project." },
+    { "date": "Dec 2026", "text": "Preprint on Zenodo: Biophysical Prediction of Eukaryotic Transcriptional Regulators Independent of Homology (doi:10.5281/zenodo.25599715)." },
+    { "date": "Aug 2026", "text": "Completed engineering internship in the SCCS Defence Division at Bharat Electronics Limited, Ghaziabad." },
+    { "date": "Sep 2025", "text": "Completed the JNCASR Summer Research Fellowship Programme in Prof. Anuranjan Anand's lab, Bengaluru." }
+  ],
+  "experience": [
+    {
+      "role": "Research Intern (incoming)",
+      "org": "National Centre for Biological Sciences (NCBS-TIFR)",
+      "dates": "Jan 2027 – Jul 2027",
+      "location": "Bengaluru, India",
+      "tag": "Bio-Instrumentation",
+      "supervisor": "Supervisor: Prof. Upinder Singh Bhalla · Collaboration: IIT Madras, IISc Bangalore, NIMHANS",
+      "bullets": [
+        "Contributing to hardware, software and phantom validation for HIBITSU, a multi-institutional transcranial ultrasound project.",
+        "Hands-on work on polymer brain mimetics (IIT Madras) and animal handling (IISc), alongside transducer interface electronics."
+      ]
+    },
+    {
+      "role": "Engineering Intern",
+      "org": "Bharat Electronics Limited (BEL), SCCS Defence Division",
+      "dates": "Jul 2026 – Aug 2026",
+      "location": "Ghaziabad, India",
+      "tag": "FPGA & Embedded",
+      "supervisor": "Supervisor: Vijay Kumar Bansal (Design Manager)",
+      "bullets": [
+        "Wrote custom VHDL and bare-metal C firmware on a Zynq-7020 (ZedBoard) over AMBA AXI, including a real-time I2S-to-UART audio spectrogram pipeline.",
+        "Assisted with Satcom-On-The-Move terminal assembly, environmental chamber testing and PID loop calibration."
+      ]
+    },
+    {
+      "role": "Summer Research Fellow (SRFP)",
+      "org": "Molecular Biology & Genetics Unit, JNCASR",
+      "dates": "Jun 2025 – Sep 2025",
+      "location": "Bengaluru, India",
+      "tag": "Wet-Lab Biology",
+      "supervisor": "Supervisor: Prof. Anuranjan Anand",
+      "bullets": [
+        "Cloned the COL4A3BP (Cert1) exon-intron region into pSPL3 for minigene splicing assays, including RNA isolation and PCR troubleshooting.",
+        "Immunofluorescence localisation of EFHC2; MATLAB pipelines for confocal Z-stack puncta analysis."
+      ]
+    },
+    {
+      "role": "Research Intern",
+      "org": "All India Institute of Medical Sciences (AIIMS), Department of Biophysics",
+      "dates": "Jan 2025 – Mar 2025",
+      "location": "New Delhi, India",
+      "tag": "Clinical Neurobiology",
+      "supervisor": "Supervisor: Dr. Jyotirmoy Banerjee",
+      "bullets": [
+        "Handled live transport of resected human epileptogenic cortical tissue for acute assays.",
+        "Assisted patch-clamp electrophysiology on GABAergic and glutamatergic synaptic activity."
+      ]
+    },
+    {
+      "role": "Research Intern",
+      "org": "Amity Institute of Neuropsychology & Neurosciences (AINN)",
+      "dates": "Jun 2024 – Sep 2024",
+      "location": "Noida, India",
+      "tag": "Computational Neuro",
+      "supervisor": "Supervisor: Dr. Birendra Nath Mallick",
+      "bullets": [
+        "Analysed rat EEG across NREM, REM and wake under muscimol and picrotoxin GABAergic modulation.",
+        "Assisted stereotaxic surgery; built spectral and burst-dynamics pipelines in MATLAB."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "hibitsu-hv-mux",
+      "title": "HIBITSU 64:256 High-Voltage Ultrasound Multiplexer PCB",
+      "category": "Bio-Hardware",
+      "year": "2026",
+      "shortSummary": "6-layer KiCad 10 board switching ±100 V ultrasound transducers for transcranial imaging.",
+      "tools": ["KiCad 10", "6-Layer PCB", "HV2801", "±100 V"],
+      "githubUrl": "",
+      "doi": "",
+      "thumbnail": "assets/images/hibitsu-pcb.png",
+      "gallery": [
+        { "src": "assets/images/hibitsu-pcb.png", "caption": "Fig. 1: 3D render of the 6-layer 64:256 HV multiplexer board." },
+        { "src": "assets/images/hibitsu-schematic.png", "caption": "Fig. 2: Schematic of HV2801K6-G switching and isolated SPI/clock." }
+      ],
+      "motivation": "Transcranial ultrasound through the skull needs many high-voltage channels switched safely from low-voltage control logic.",
+      "methodology": "HV2801K6-G analog switches with 100 nF / 250 V decoupling and daisy-chained SPI; ISO7741DW isolation; CDCLVC1104PW clock buffering; ±100 V and +5 V planes; 80-pin connector to 64 channels.",
+      "outcome": "Conceptual design completed ahead of on-site development at NCBS-TIFR. Bench validation has not been performed."
+    },
+    {
+      "id": "stage-top-incubator",
+      "title": "Automated Stage-Top Live-Cell Incubator",
+      "category": "Bio-Hardware",
+      "year": "2026",
+      "shortSummary": "Modular PETG chassis and custom KiCad control board for microscopy-compatible live-cell culture.",
+      "tools": ["SolidWorks", "KiCad", "Embedded C", "PID"],
+      "githubUrl": "https://github.com/AryanPROFFESOR/Bench_Top_Cell_Incubator",
+      "doi": "",
+      "thumbnail": "assets/images/incubator-cad.png",
+      "video": { "src": "assets/videos/incubator-demo.mp4", "poster": "assets/images/incubator-cad.png", "caption": "Video: chassis carriage movement and control board bring-up (add your clip)." },
+      "gallery": [
+        { "src": "assets/images/incubator-cad.png", "caption": "Fig. 1: SolidWorks model of the PETG chassis with rack-and-pinion carriage." },
+        { "src": "assets/images/incubator-pcb.png", "caption": "Fig. 2: 4-layer KiCad control board on a Raspberry Pi Pico W." }
+      ],
+      "motivation": "Live-cell imaging on an inverted microscope needs stable temperature, humidity and CO₂ in a footprint that fits the stage.",
+      "methodology": "Rack-and-pinion carriage for 96-well positioning. MAX31865 RTD converters for thermal feedback and DRV8871 drivers for Peltier PID regulation at 37 °C, 95% RH, CO₂.",
+      "outcome": "Prototype-level mechanical and electronic design. CAD and PCB files are in the linked repository."
+    },
+    {
+      "id": "c1orf56-biophysics",
+      "title": "Homology-Independent Biophysical Prediction of Regulators (C1orf56)",
+      "category": "Computational Bio & Neuro",
+      "year": "2026",
+      "shortSummary": "Sequence-biophysics ML pipeline that predicts transcriptional regulators without homology and prioritises C1orf56.",
+      "tools": ["Python", "Scanpy", "GRNBoost2", "Random Forest"],
+      "githubUrl": "",
+      "doi": "https://doi.org/10.5281/zenodo.25599715",
+      "thumbnail": "assets/images/c1orf56-umap.png",
+      "gallery": [
+        { "src": "assets/images/c1orf56-umap.png", "caption": "Fig. 1: UMAP of the 27-dimensional biophysical feature space, R1 versus N0." },
+        { "src": "assets/images/c1orf56-expression.png", "caption": "Fig. 2: C1orf56 expression on MGE interneuron Leiden clusters." }
+      ],
+      "motivation": "Motif-based tools miss orphan loci and moonlighting regulators with no DNA-binding motif.",
+      "methodology": "27 biophysical descriptors; CD-HIT at 40% identity; Leave-One-Cluster-Out Random Forest; leave-one-species-out checks; GRNBoost2 network scored along pseudotime with AUCell.",
+      "outcome": "LOCO AUROC 0.888 versus a label-shuffled null of 0.479. C1orf56 nominated computationally (P_reg = 0.876). No wet-lab validation yet."
+    },
+    {
+      "id": "sric-format",
+      "title": ".SriC: Out-of-Core Memory-Mapped Sparse Matrix Format",
+      "category": "Computational Bio & Neuro",
+      "year": "2026",
+      "shortSummary": "Binary sparse-matrix engine benchmarked on >220,000-cell datasets with lossless reconstruction.",
+      "tools": ["Python", "mmap", "scRNA-seq", "Benchmarking"],
+      "githubUrl": "https://github.com/AryanPROFFESOR/SriC_DATA_FORMAT",
+      "doi": "",
+      "thumbnail": "assets/images/sric-benchmark.png",
+      "gallery": [
+        { "src": "assets/images/sric-benchmark.png", "caption": "Fig. 1: File size, .h5ad versus .SriC, for MGE (1.51×) and CGE (1.53×)." },
+        { "src": "assets/images/sric-umap.png", "caption": "Fig. 2: UMAP of reconstructed data; maximum error 0.00." }
+      ],
+      "motivation": "HDF5 single-cell matrices exceed available RAM and make gene-level queries slow.",
+      "methodology": "Dynamic chunking, memory mapping and ZINB estimators so matrices stream from disk without full loading.",
+      "outcome": "1.51× (MGE, 222,434 × 58,232) and 1.53× (CGE, 227,671 × 58,232) compression versus .h5ad, with maximum reconstruction error 0.00."
+    },
+    {
+      "id": "parkinson-qmri",
+      "title": "7T qMRI-to-Spatial-Transcriptomics Sensitivity Framework",
+      "category": "Computational Bio & Neuro",
+      "year": "2026",
+      "shortSummary": "Statistical audit of imaging-transcriptomics alignment in Parkinson's disease: collinearity, blocked CV, spatial nulls.",
+      "tools": ["Python", "qMRI", "Spatial Transcriptomics", "Stats"],
+      "githubUrl": "https://github.com/AryanPROFFESOR/Parkinson_qMRI_to_Spatial_Transcriptomics_Framework",
+      "doi": "",
+      "thumbnail": "assets/images/parkinson-vif.png",
+      "gallery": [
+        { "src": "assets/images/parkinson-vif.png", "caption": "Fig. 1: VIF and design PCA for five 7T qMRI metrics (n = 52)." },
+        { "src": "assets/images/parkinson-q2.png", "caption": "Fig. 2: Out-of-sample Q² across LOO-ROI, LODO, LOSO and buffered CV." }
+      ],
+      "motivation": "Claims rest on 12 ROIs and five strongly collinear metrics, which is fragile without explicit controls.",
+      "methodology": "VIF and PCA diagnostics; non-negative Log-Ridge and Poisson models under blocked CV; 2,048 eigenmode spatial surrogates; 5,000 subject-level bootstraps.",
+      "outcome": "Cortical depth alone (Q² = 0.83) outperformed the five-metric Ridge model (0.71). 0 of 33 pathway-metric pairs survived FWER < 0.05."
+    },
+    {
+      "id": "omicspymol",
+      "title": "omicspymol: Structural Multi-Omics Package for PyMOL",
+      "category": "Computational Bio & Neuro",
+      "year": "2026",
+      "shortSummary": "PyMOL plugin mapping SASA, structural FDR and structural Mendelian randomisation onto 3D protein structures.",
+      "tools": ["Python", "PyMOL", "Structural Biology", "Multi-Omics"],
+      "githubUrl": "",
+      "doi": "",
+      "thumbnail": "assets/images/omicspymol.png",
+      "gallery": [
+        { "src": "assets/images/omicspymol.png", "caption": "Fig. 1: Multi-omics statistics mapped onto protein coordinates in PyMOL." }
+      ],
+      "motivation": "Multi-omics hits are usually reported as gene lists with no indication of where they sit on the protein.",
+      "methodology": "Maps SASA, structural FDR and Transferable Structural Omics Scores onto residue coordinates for structural prioritisation.",
+      "outcome": "Python plugin for structural prioritisation of multi-omics hits."
+    },
+    {
+      "id": "ds-asa",
+      "title": "DS-ASA: 16×16 Sparsity-Aware Systolic Array",
+      "category": "Silicon & Embedded",
+      "year": "2026",
+      "shortSummary": "Zynq-7020 accelerator in SystemVerilog, verified against a cycle-accurate MATLAB golden model, cutting workload energy by 15%.",
+      "tools": ["SystemVerilog", "Vivado", "Zynq-7020", "MATLAB"],
+      "githubUrl": "https://github.com/AryanPROFFESOR/approx-systolic-array-zynq",
+      "doi": "",
+      "thumbnail": "assets/images/dsasa-array.png",
+      "gallery": [
+        { "src": "assets/images/dsasa-array.png", "caption": "Fig. 1: Systolic array block diagram with sparsity-aware gating." },
+        { "src": "assets/images/dsasa-waveform.png", "caption": "Fig. 2: Verification waveform against the MATLAB golden model." }
+      ],
+      "motivation": "Sparse activations waste MAC cycles and energy in dense systolic arrays.",
+      "methodology": "RTL design with sparsity-aware gating, cycle-accurate verification and AMD Vivado synthesis.",
+      "outcome": "15% reduction in workload energy in the reported configuration."
+    },
+    {
+      "id": "fpga-neuromorphic",
+      "title": "45nm Custom FPGA Fabric & Neuromorphic Spiking Network",
+      "category": "Silicon & Embedded",
+      "year": "2026",
+      "shortSummary": "Transistor-level CMOS design of 6-LUTs, SRAM/BRAM and sub-threshold spiking neurons in Cadence Virtuoso.",
+      "tools": ["Cadence Virtuoso", "45nm CMOS", "Neuromorphic", "SRAM/BRAM"],
+      "githubUrl": "https://github.com/AryanPROFFESOR/FPGA_PL_TRANSISTOR_DEVLOPMENT",
+      "doi": "",
+      "thumbnail": "assets/images/fpga-neuromorphic.png",
+      "gallery": [
+        { "src": "assets/images/axon-hillock-schematic.png", "caption": "Fig. 1: Axon-Hillock and DPI synaptic circuits in Cadence Virtuoso." },
+        { "src": "assets/images/dpi-transient.png", "caption": "Fig. 2: Spectre transient simulation of the synaptic circuit." }
+      ],
+      "motivation": "Brain-inspired low-power computation calls for analogue neurons in the sub-threshold regime.",
+      "methodology": "Sub-threshold 45nm (gpdk045) Axon-Hillock neurons and DPI synapses with short-term plasticity; SKILL scripts automate layout and routing.",
+      "outcome": "Schematic-level design and simulation. No silicon fabrication has been performed."
+    }
+  ],
+  "publications": [
+    {
+      "type": "PREPRINT",
+      "title": "Biophysical Prediction of Eukaryotic Transcriptional Regulators Independent of Homology: Cross-Species Validation and Prioritization of C1orf56",
+      "authors": ["Aryan", "Shiv Ram Meena"],
+      "venue": "Zenodo Preprint",
+      "date": "Dec 2026",
+      "doi": "https://doi.org/10.5281/zenodo.25599715",
+      "code": "",
+      "thumbnail": "assets/images/pub-c1orf56.png",
+      "takeaway": "Homology-independent biophysical features separate regulators across species and prioritise C1orf56.",
+      "abstract": "A Random Forest on a 27-dimensional biophysical feature space separates curated transcriptional regulators from matched non-regulatory nuclear proteins. Sequence clusters at 40% identity are held out, and leave-one-species-out evaluation spans five species. The classifier nominates C1orf56 from a proteome screen. All evidence is computational.",
+      "bibtex": "@misc{aryan2026c1orf56,\n  author    = {Aryan and Meena, Shiv Ram},\n  title     = {Biophysical Prediction of Eukaryotic Transcriptional Regulators Independent of Homology: Cross-Species Validation and Prioritization of C1orf56},\n  year      = {2026},\n  publisher = {Zenodo},\n  doi       = {10.5281/zenodo.25599715}\n}"
+    },
+    {
+      "type": "BOOK CHAPTER",
+      "title": "A Computational Experiment for Classification of Mesocortical Dopaminergic Pathways Based on Human Addiction Patterns",
+      "authors": ["Aayush Mangla", "Aryan", "Ankita Sarkar", "Gaurang Khera", "Mansi Jhamb"],
+      "venue": "Proceedings of ICAAI 2025, Lecture Notes in Electrical Engineering, Springer Nature Singapore",
+      "date": "2026",
+      "doi": "https://doi.org/10.1007/978-981-92-2285-8",
+      "code": "",
+      "thumbnail": "assets/images/pub-mesocortical.png",
+      "takeaway": "Autoencoder-enhanced UMAP with K-Means, then stacking and voting classifiers, separates addiction-related patterns across three dopaminergic pathways.",
+      "abstract": "A predictive framework for addiction risk profiling across nigrostriatal, mesolimbic and mesocortical pathways. Autoencoder-enhanced UMAP with K-Means reached a silhouette score of 0.7281. Stacking and voting classifiers reported about 99.4% accuracy, with motor and reward pathways the stronger predictors.",
+      "bibtex": "@incollection{aryan2026mesocortical,\n  author    = {Mangla, Aayush and Aryan and Sarkar, Ankita and Khera, Gaurang and Jhamb, Mansi},\n  title     = {A Computational Experiment for Classification of Mesocortical Dopaminergic Pathways Based on Human Addiction Patterns},\n  booktitle = {Proceedings of ICAAI 2025},\n  series    = {Lecture Notes in Electrical Engineering},\n  publisher = {Springer Nature Singapore},\n  year      = {2026},\n  doi       = {10.1007/978-981-92-2285-8}\n}"
+    },
+    {
+      "type": "IN PREPARATION",
+      "title": "Latent State Transitions and Weibull Beta-Burst Dynamics in Rat Superior Colliculus EEG under GABAergic Modulation",
+      "authors": ["Aryan", "B. N. Mallick"],
+      "venue": "Manuscript in preparation",
+      "date": "2026–2027",
+      "doi": "",
+      "code": "",
+      "thumbnail": "assets/images/pub-manuscript.png",
+      "takeaway": "Quantifies vigilance-state latent transitions and beta-burst timing under muscimol and picrotoxin.",
+      "abstract": "Epidural EEG from rat superior colliculus across NREM, REM and wake under baseline, muscimol and picrotoxin conditions. Beta bursts are clustered into archetypes and state transitions are quantified. This manuscript is in preparation and has not been peer reviewed.",
+      "bibtex": ""
+    }
+  ],
+  "skills": [
+    { "title": "Wet-Lab & Preclinical", "items": ["Molecular cloning, pSPL3 minigene assays", "RNA isolation, PCR, SDS-PAGE", "Immunofluorescence, confocal analysis", "Resected human brain tissue handling", "Stereotaxic surgery, animal handling", "Behavioural assay hardware"] },
+    { "title": "Bio-Hardware & CAD", "items": ["KiCad 10 (multi-layer HV PCB)", "SolidWorks, Fusion 360", "Ultrasound multiplexer electronics", "Live-cell instrumentation", "3D printing & prototyping"] },
+    { "title": "Computational Bio & ML", "items": ["Python, R, MATLAB, PyTorch", "Scanpy, PyDESeq2, GRNBoost2, PyMOL", "DeepLabCut pose tracking", "Single-cell & multi-omics", "EEG burst analysis", "Leakage-free validation"] },
+    { "title": "VLSI, FPGA & Embedded", "items": ["SystemVerilog, VHDL", "AMBA AXI, Vivado / Vitis", "Cadence Virtuoso (45 nm CMOS)", "C / C++, FreeRTOS, ROS 2", "Zynq-7000, STM32, ESP32"] }
+  ]
+}
